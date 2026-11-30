@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/NVFHzn3iIkZXFSiAl">
+  <a href="https://share.google/9EJMAsshfDBDpsHor">
     <img src="https://img.shields.io/badge/📚%20OPEN%20THE%20COMPANION-00695C?style=for-the-badge&logo=google&labelColor=263238&color=80CBC4" alt="Open the Companion" />
   </a>
 </div>
@@ -205,7 +205,7 @@ Bring the prompts to your book club.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/NVFHzn3iIkZXFSiAl">
+  <a href="https://share.google/9EJMAsshfDBDpsHor">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20COMPANION-00695C?style=for-the-badge&logo=google&labelColor=263238&color=80CBC4" alt="Start the Companion" />
   </a>
 </div>
